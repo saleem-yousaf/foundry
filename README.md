@@ -13,6 +13,7 @@ An interactive, vendor-neutral field guide to deploying Microsoft Foundry
 
 Static, no tracking, no backend, nothing leaves the browser. Strict Content
 Security Policy in a meta tag (no inline script or style), so it is safe on any
-host. Self-hosted IBM Plex fonts.
+host. Headings use a self-hosted Montserrat file; body text uses the device
+font. Follows the visitor's light or dark setting.
 
 Served at https://saleemyousaf.co.uk/foundry/

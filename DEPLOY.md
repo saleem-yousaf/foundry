@@ -7,9 +7,9 @@ subpath with no edits.
 
 ## Part 1, the microsite repo (this bundle)
 1. Create a new GitHub repo named exactly  foundry
-2. Upload every file in this bundle to the repo ROOT, keeping the fonts/ folder:
+2. Upload every file in this bundle to the repo ROOT:
    index.html, attack-paths.html, app.js, style.css, favicon.svg, og-foundry.png,
-   _headers, .nojekyll, README.md, DEPLOY.md, and fonts/ (6 files).
+   montserrat.woff2, montserrat-OFL.txt, _headers, .nojekyll, README.md, DEPLOY.md.
    IMPORTANT: upload the FILES to the root. Do not drag a folder named foundry-site
    or dist into the repo, that would nest them and break the paths.
 3. Settings, Pages: Source = Deploy from a branch, Branch = main, Folder = / (root).
@@ -17,7 +17,7 @@ subpath with no edits.
    project repos are served automatically at saleemyousaf.co.uk/<repo-name>.
 5. Wait for Pages to publish, then open https://saleemyousaf.co.uk/foundry/
 
-Note: .nojekyll stops Jekyll touching the files (needed for the fonts folder).
+Note: .nojekyll stops Jekyll touching the files.
 GitHub Pages ignores _headers (it is a Cloudflare/Netlify file); the CSP meta tag
 is the live policy and is enough. If you ever front it with Cloudflare, _headers
 adds frame-ancestors and the security headers.

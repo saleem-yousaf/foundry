@@ -27,10 +27,11 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"TechArticle","headline":"Foundry Field Guide: deploy Microsoft Foundry securely","description":"Deploy Microsoft Foundry so one failed control is not a breach. Trace threats through the guardrails, follow the deployment step by step, and explore fifteen attack paths.","image":"https://saleemyousaf.co.uk/foundry/og-foundry.png","datePublished":"2026-11-03","author":{"@type":"Person","name":"Saleem Yousaf","url":"https://saleemyousaf.co.uk","sameAs":["https://www.linkedin.com/in/saleemyousaf","https://github.com/saleem-yousaf","https://cyberspartans.co.uk"]},"publisher":{"@type":"Person","name":"Saleem Yousaf","url":"https://saleemyousaf.co.uk"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://saleemyousaf.co.uk/foundry/"}}
 </script>
-<meta name="theme-color" content="#0E1116">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0f2d" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+<link rel="preload" href="montserrat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=2">
 <script src="app.js" defer></script>
 </head>
 <body>
@@ -38,7 +39,7 @@
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#main"><img src="favicon.svg" alt="" width="26" height="26"><span>Foundry Field Guide</span></a>
+    <a class="brand" href="#main"><img src="favicon.svg?v=2" alt="" width="26" height="26"><span>Foundry Field Guide</span></a>
     <nav class="nav" aria-label="Sections">
       <a href="#overview">Overview</a>
       <a href="#explorer">Explorer</a>
@@ -59,12 +60,22 @@
 
 <div class="hero">
   <div class="wrap">
-    <h1>Deploy Microsoft Foundry so one failed control is not a breach</h1>
+    <div>
+    <h1><b>Deploy Microsoft Foundry</b> so one failed control is not a breach</h1>
     <p class="lead">A working guide for platform and security teams. Trace an attack through the guardrails, switch a control off to see what still holds, then follow the deployment one checked step at a time.</p>
     <div class="actions">
       <a class="btn primary" href="#explorer">Trace a threat</a>
       <a class="btn" href="#deploy">Start the deployment</a>
     </div>
+    </div>
+    <figure class="stand" aria-label="Example trace: one control is switched off and the next one stops the attack">
+      <span class="cap">Indirect prompt injection</span>
+      <ol>
+        <li class="off">Tool response guardrail <small>Switched off</small></li>
+        <li class="ok">Tool call guardrail <small>Held</small></li>
+        <li class="rest">Agent identity <small>Not reached</small></li>
+      </ol>
+    </figure>
   </div>
 </div>
 
