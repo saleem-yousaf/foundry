@@ -1,0 +1,22 @@
+# Tells IndexNow (Bing, Yandex, Naver, Seznam and the AI search that reads Bing)
+# that this page changed, on every deploy. Google ignores IndexNow, so Google is
+# handled separately by the sitemap lastmod refresh in the saleem-yousaf.github.io
+# repo. The key file lives at the domain root in that repo and must be live for
+# IndexNow to accept these, so merge that repo's change first.
+name: IndexNow ping
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Notify IndexNow
+        run: |
+          curl -sS -X POST https://api.indexnow.org/indexnow \
+            -H "Content-Type: application/json; charset=utf-8" \
+            --data '{"host":"saleemyousaf.co.uk","key":"2bd1cfd8736c4c65a1337dcfdcb61e57","keyLocation":"https://saleemyousaf.co.uk/2bd1cfd8736c4c65a1337dcfdcb61e57.txt","urlList":["https://saleemyousaf.co.uk/foundry/","https://saleemyousaf.co.uk/foundry/attack-paths.html"]}' \
+            -w "\nIndexNow HTTP %{http_code}\n" || echo "IndexNow ping failed, not blocking the deploy"
